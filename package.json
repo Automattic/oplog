@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "monk": "0.7.0",
-    "bson": "0.0.6",
+    "bson": "1.1.4",
     "wildcard": "0.1.2",
     "debug": "*"
   },
